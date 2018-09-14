@@ -6,7 +6,7 @@
 * on student joining class push back to gauss to remove coins
 * Open zoom/hangout/skype link to video group chat - one click
 * Can students join group class late? 15 mins
-* what if only one student in group?
+* what if only one student in group? Check what competitors do
 
 ![](https://cdn.gsacademy.com/rtc.png)
 
@@ -16,4 +16,3 @@
 * batch job to generate/update classes db?
 * if teacher cancels lesson needs to be removed from app - create admin view?
 * new db? postgres with node? 
-* Check if only one in group what competitors do
