@@ -8,6 +8,8 @@
 * Can students join group class late? 15 mins
 * what if only one student in group?
 
+![](https://cdn.gsacademy.com/rtc.png)
+
 ### Extra features and queries
 
 * push class info to gauss for banners that show students current class, spaces available
