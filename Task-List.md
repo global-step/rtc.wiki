@@ -14,3 +14,4 @@
 * Fetch class info from Gauss - 1-2 days
 * Push back to class when student joins class so coins are removed - 2 days
 * Create dynamic hangout/zoom links - 4 hours 
+* Bug fixing - 2 days
